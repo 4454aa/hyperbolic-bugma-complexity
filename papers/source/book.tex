@@ -1,0 +1,28 @@
+\documentclass[UTF8,fontset=none,zihao=-4,a4paper]{ctexart}
+\usepackage[margin=21mm,headheight=15pt]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,booktabs,graphicx,array,tabularx,xcolor,caption,fancyhdr,hyperref}
+\setmainfont{texgyretermes-regular.otf}[BoldFont=texgyretermes-bold.otf,ItalicFont=texgyretermes-italic.otf]
+\setmonofont{texgyrecursor-regular.otf}
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\setCJKmonofont{FandolSong-Regular.otf}
+\hypersetup{unicode,colorlinks=true,linkcolor=black,urlcolor=blue,bookmarksnumbered=true}
+\pagestyle{fancy}\fancyhf{}\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\linespread{1.045}\setlength{\parskip}{3pt}\emergencystretch=2em
+\captionsetup{font=small,hypcap=false,labelsep=quad}
+\ctexset{section={format=\centering\bfseries\zihao{4},beforeskip=14pt,afterskip=7pt},
+ subsection={format=\bfseries\zihao{-4},beforeskip=9pt,afterskip=3pt}}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{5pt}
+\setlength{\intextsep}{7pt}
+\newcommand{\T}[1]{{\small\ttfamily\detokenize{#1}}}
+\newcommand{\Opt}{\operatorname{OPT}}
+\newcommand{\ttitle}[2]{\begin{center}{\LARGE\bfseries #1}\par\vspace{4pt}{\large #2}\end{center}}
+\newcommand{\lead}[1]{\par\noindent\textbf{#1}\quad\ignorespaces}
+\newcommand{\pic}[2]{\includegraphics[width=#1\linewidth]{images/#2.png}}
+\newcommand{\done}{\unskip\nobreak\hfill$\square$\par}
+\newcommand{\pagenew}{\clearpage}
+\newcommand{\plate}[2]{\begin{center}\includegraphics[width=.94\linewidth]{#1.pdf}\captionof{figure}{#2}\end{center}}
+\newcommand{\ct}[1]{\begin{center}\small\renewcommand{\arraystretch}{1.09}#1\end{center}}
+\raggedbottom

@@ -1,0 +1,23 @@
+# Lean
+.lake/
+*.olean
+*.ilean
+*.olean.hash
+*.ilean.hash
+*.trace
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.synctex.gz
+*.xdv
+*.fls
+*.fdb_latexmk
+# Editors
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/

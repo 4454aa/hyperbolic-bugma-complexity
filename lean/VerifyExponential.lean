@@ -1,0 +1,4 @@
+import QualAllVerified
+
+#check HyperbolicBugma.GlobalTransport.actual_timer_exponential_unconditional
+#print axioms HyperbolicBugma.GlobalTransport.actual_timer_exponential_unconditional

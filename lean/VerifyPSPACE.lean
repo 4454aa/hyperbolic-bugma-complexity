@@ -1,0 +1,5 @@
+import PackedPSPACEProof
+
+#check HyperbolicBugma.PackedReduction.actual_pspace_reduction
+#print axioms HyperbolicBugma.PackedReduction.actual_pspace_reduction
+#print axioms HyperbolicBugma.InputLength.actual_pspace_by_input_length

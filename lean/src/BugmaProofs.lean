@@ -1,0 +1,8 @@
+import PackedPSPACEProof
+import QualAllVerified
+
+#print axioms HyperbolicBugma.PackedReduction.actual_pspace_reduction
+#print axioms HyperbolicBugma.PackedReduction.table_compile_sound
+#print axioms HyperbolicBugma.PackedAllLifts.actual_lifts_required
+#print axioms HyperbolicBugma.InputLength.actual_pspace_by_input_length
+#print axioms HyperbolicBugma.GlobalTransport.actual_timer_exponential_unconditional
