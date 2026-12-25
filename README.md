@@ -25,6 +25,8 @@ $$N(I_n)=18171n-12160,\qquad \operatorname{Opt}(I_n)=11894\cdot 2^n-20356.$$
 - [书面证明](papers/双曲指数关卡的精确最短步数.pdf)
 - [Lean 主定理](lean/src/QualAllVerified.lean)：`actual_timer_exponential_unconditional`（$n\ge 3$）
 
+- [指数关卡通关演示](https://www.bilibili.com/video/BV1vgSTzWEWZ/)
+
 ## 形式化验证
 
 Lean 4.19.0，无 Mathlib 依赖。两个证明共用一套规则和几何实现。有限核验使用 `native_decide`。PSPACE 证明给出合法关卡、可达性等价、输入长度及工作空间的多项式界；复杂度按通常的二进制运算模型计量。
@@ -35,6 +37,8 @@ lake build
 lake env lean -s 65536 VerifyPSPACE.lean
 lake env lean -s 65536 VerifyExponential.lean
 ```
+
+本项目的 Lean 形式化主要借助 ChatGPT Dot 完成，Plus只能用6Luna。一开始没明说导致证明过度贴近原版程序实现，代码量明显膨胀。
 
 两册 TeX 源文件及必要图件位于 `papers/source/`。
 
